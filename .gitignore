@@ -45,3 +45,8 @@ Thumbs.db
 
 # Local PostgreSQL (keep for development)
 # Don't commit your local database credentials
+
+# Security - Don't deploy cleanup scripts
+cleanup_db.py
+*_cleanup.py
+admin_tools.py
